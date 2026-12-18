@@ -10,8 +10,10 @@
 [![Edge AI - 100% Offline](https://img.shields.io/badge/Architecture-100%25_Offline_Zero--Cloud-brightgreen.svg)](#)
 [![Languages - EN | HI | TE](https://img.shields.io/badge/Multilingual-English_%7C_हिन्दी_%7C_తెలుగు-teal.svg)](#)
 [![Smart India Hackathon 2026](https://img.shields.io/badge/Initiative-Smart_India_Hackathon_2026-amber.svg)](#)
+[![Live Demo - Vercel](https://img.shields.io/badge/Live_Demo-Vercel-000000.svg?logo=vercel&logoColor=white)](https://aura-offline-ai-health-platform.vercel.app)
 
 <p align="center">
+  <strong>Live Application:</strong> <a href="https://aura-offline-ai-health-platform.vercel.app" target="_blank">https://aura-offline-ai-health-platform.vercel.app</a><br>
   <strong>Developed by Pallavi Sowreddi</strong> (B.Tech Student)<br>
   <em>Smart India Hackathon (SIH) 2026 Edition • Project Expo</em>
 </p>
